@@ -1,1 +1,4 @@
-Welcome to the cli wiki!
+## CLI Commands
+
+- wp-init
+- wp-serve
