@@ -1,8 +1,8 @@
 ### SYNOPSIS
 
 ```
-npm init [--force|-f|--yes|-y]
-npm init [DIR]
+wp init [--force|-f|--yes|-y]
+wp init [DIR]
 ```
 ### DESCRIPTION
 
