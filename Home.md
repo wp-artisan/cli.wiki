@@ -1,4 +1,11 @@
-## CLI Commands
+# CLI documentation
 
-- [wp-init](https://github.com/wp-artisan/cli/wiki/wp-init)
-- [wp-serve](https://github.com/wp-artisan/cli/wiki/wp-serve)
+## CLI commands
+
+* [`init`]()
+
+## Configuring the tool
+
+## Using the tool
+
+
