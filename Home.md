@@ -2,7 +2,8 @@
 
 ## CLI commands
 
-* [`init`]()
+* [`init`](https://github.com/wp-artisan/cli/wiki/command:-init)
+* [`serve`]()
 
 ## Configuring the tool
 
